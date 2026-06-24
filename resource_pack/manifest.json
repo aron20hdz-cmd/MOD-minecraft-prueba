@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Mi Mod",
+    "description": "Resource Pack de mi mod de Minecraft Bedrock",
+    "uuid": "e1851950-0498-48fa-a0a4-029a4198ea69",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "3b98905b-29e7-4791-9625-f92cf3161705",
+      "version": [1, 0, 0]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "resource_pack_name": "Mi Mod RP",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "camara":      { "textures": "textures/items/camara" },
+    "foto":        { "textures": "textures/items/foto" },
+    "foto_pasto":  { "textures": "textures/items/foto_pasto" },
+    "foto_zombi":  { "textures": "textures/items/foto_zombi" },
+    "foto_aldea":  { "textures": "textures/items/foto_aldea" }
+  }
+}
