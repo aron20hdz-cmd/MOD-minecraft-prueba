@@ -34,6 +34,13 @@ Un add-on de Bedrock siempre tiene DOS partes:
 - Las texturas de ítems deben ser PNG de **16x16 píxeles**
 
 ## Cómo instalarlo en Minecraft
-1. Copia `behavior_pack` a: `Android: /games/com.mojang/behavior_packs/`
-2. Copia `resource_pack` a: `Android: /games/com.mojang/resource_packs/`
+
+**Windows:**
+1. Copia `behavior_pack` a: `%LOCALAPPDATA%\Packages\Microsoft.MinecraftUWP_8wekyb3d8bbwe\LocalState\games\com.mojang\behavior_packs\`
+2. Copia `resource_pack` a: `%LOCALAPPDATA%\Packages\Microsoft.MinecraftUWP_8wekyb3d8bbwe\LocalState\games\com.mojang\resource_packs\`
+
+**Android:**
+1. Copia `behavior_pack` a: `/games/com.mojang/behavior_packs/`
+2. Copia `resource_pack` a: `/games/com.mojang/resource_packs/`
+
 3. En el mundo: Configuración → Packs de comportamiento → activa el tuyo
